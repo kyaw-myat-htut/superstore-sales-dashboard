@@ -3,7 +3,7 @@
 ## Objective
 Find what sells, what makes money and what loses money, so company leaders can act on it.
 
-![Superstore findings and charts](Pivot_Chart_Findings.png)
+![Superstore findings and charts](Pivot_Chart.png)
 
 ## Data
 Sample Superstore dataset: 9,994 order lines and 5,009 orders from 2014 to 2017.
